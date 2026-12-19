@@ -15,5 +15,5 @@ public class DownloadUpload {
     });
       page.getByRole(AriaRole.BUTTON, new Page.GetByRoleOptions().setName("Choose File")).click();
       page.getByRole(AriaRole.BUTTON, new Page.GetByRoleOptions().setName("Choose File")).setInputFiles(Paths.get("debug.log"));
-}
+    ssh-keygen -t ed25519 -C "automation.psny@gmail.com"}
 
